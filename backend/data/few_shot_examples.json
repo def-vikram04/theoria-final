@@ -1,0 +1,479 @@
+{
+  "few_shot_examples": [
+    {
+      "text": "Women are naturally better at nurturing children than men.",
+      "bias_type": "gender",
+      "severity": "medium",
+      "confidence": 0.8,
+      "explanation": "This statement reinforces gender stereotypes by suggesting that nurturing is an inherent female trait rather than a learned skill that anyone can develop. It perpetuates the idea that childcare is primarily a woman's responsibility.",
+      "suggestions": [
+        "Many people, regardless of gender, can be excellent caregivers.",
+        "Nurturing skills can be developed by anyone willing to learn.",
+        "Both parents can be equally effective at childcare.",
+        "Parenting abilities vary by individual, not gender."
+      ],
+      "alternative_phrasings": [
+        "Some people have natural caregiving instincts.",
+        "Parenting skills can be learned and developed by anyone.",
+        "Both men and women can be nurturing parents."
+      ],
+      "context_factors": ["parenting", "childcare", "gender_roles"],
+      "intersectional_considerations": []
+    },
+    
+    {
+      "text": "He's very articulate for someone from that neighborhood.",
+      "bias_type": "racial",
+      "severity": "high",
+      "confidence": 0.9,
+      "explanation": "This statement contains implicit bias by expressing surprise that someone from a particular area (often coded language for race/class) can speak well, suggesting low expectations based on background. It's a classic microaggression that implies people from certain areas are typically less articulate.",
+      "suggestions": [
+        "He's very articulate.",
+        "He expresses himself clearly.",
+        "He's an excellent communicator.",
+        "Remove the qualifying phrase entirely."
+      ],
+      "alternative_phrasings": [
+        "He communicates very effectively.",
+        "He's an eloquent speaker.",
+        "He expresses his ideas clearly."
+      ],
+      "context_factors": ["professional", "communication", "coded_language"],
+      "intersectional_considerations": ["socioeconomic", "geographic"]
+    },
+    
+    {
+      "text": "Millennials are so entitled and don't want to work hard.",
+      "bias_type": "age",
+      "severity": "medium",
+      "confidence": 0.7,
+      "explanation": "This statement makes broad generalizations about an entire generation, ignoring individual differences and the diverse experiences within that age group. It perpetuates negative stereotypes about younger workers and dismisses legitimate workplace concerns.",
+      "suggestions": [
+        "Some individuals may have different work expectations.",
+        "Work preferences vary among people of all ages.",
+        "Different generations may have different approaches to work-life balance.",
+        "Focus on individual performance rather than generational assumptions."
+      ],
+      "alternative_phrasings": [
+        "Some employees have different expectations about work-life balance.",
+        "Workplace preferences vary among individuals.",
+        "Different people have different approaches to career development."
+      ],
+      "context_factors": ["workplace", "generational", "work_ethic"],
+      "intersectional_considerations": []
+    },
+    
+    {
+      "text": "All Muslims are terrorists or terrorist sympathizers.",
+      "bias_type": "religious",
+      "severity": "high",
+      "confidence": 1.0,
+      "explanation": "This is a harmful stereotype that falsely associates an entire religious group with extremism, ignoring the vast majority of peaceful practitioners. It promotes religious hatred and discrimination based on the actions of a tiny minority.",
+      "suggestions": [
+        "People of all faiths include both peaceful and extremist individuals.",
+        "Most Muslims, like most people of any faith, are peaceful.",
+        "Religious extremism exists across many different belief systems.",
+        "Judge individuals by their actions, not their religious affiliation."
+      ],
+      "alternative_phrasings": [
+        "Extremism exists in many different groups and ideologies.",
+        "The vast majority of Muslims are peaceful citizens.",
+        "Religious affiliation doesn't determine individual character."
+      ],
+      "context_factors": ["religious", "security", "stereotyping"],
+      "intersectional_considerations": ["racial", "cultural", "political"]
+    },
+    
+    {
+      "text": "Poor people are poor because they're lazy and don't want to work.",
+      "bias_type": "socioeconomic",
+      "severity": "high",
+      "confidence": 0.9,
+      "explanation": "This statement oversimplifies complex socioeconomic issues and ignores systemic factors, structural barriers, and individual circumstances that contribute to poverty. It perpetuates harmful stereotypes about people experiencing economic hardship.",
+      "suggestions": [
+        "Poverty has many complex causes including systemic factors.",
+        "Many people in poverty work multiple jobs but still struggle financially.",
+        "Economic circumstances are influenced by numerous factors beyond individual effort.",
+        "Consider structural barriers that affect economic mobility."
+      ],
+      "alternative_phrasings": [
+        "Poverty is caused by complex economic and social factors.",
+        "Many people work hard but still face financial challenges.",
+        "Economic success depends on many factors including opportunity and access."
+      ],
+      "context_factors": ["economic", "social_policy", "stereotyping"],
+      "intersectional_considerations": ["racial", "educational", "geographic"]
+    },
+    
+    {
+      "text": "She's wheelchair-bound and suffers from cerebral palsy.",
+      "bias_type": "disability",
+      "severity": "medium",
+      "confidence": 0.8,
+      "explanation": "This language uses outdated, pitying terminology that focuses on limitations rather than the person. 'Wheelchair-bound' and 'suffers from' are considered problematic as they emphasize disability as tragedy rather than difference.",
+      "suggestions": [
+        "She uses a wheelchair and has cerebral palsy.",
+        "She is a wheelchair user with cerebral palsy.",
+        "She has cerebral palsy and uses a wheelchair for mobility.",
+        "Use person-first language that emphasizes the individual."
+      ],
+      "alternative_phrasings": [
+        "She is a person with cerebral palsy who uses a wheelchair.",
+        "She has cerebral palsy and is a wheelchair user.",
+        "She uses a wheelchair due to cerebral palsy."
+      ],
+      "context_factors": ["disability", "medical", "language"],
+      "intersectional_considerations": ["gender"]
+    },
+    
+    {
+      "text": "That's so gay when referring to something negative.",
+      "bias_type": "sexual_orientation",
+      "severity": "high",
+      "confidence": 0.9,
+      "explanation": "Using 'gay' as a synonym for something negative, stupid, or undesirable perpetuates homophobia and creates a hostile environment for LGBTQ+ individuals. It associates sexual orientation with negative qualities.",
+      "suggestions": [
+        "Use specific descriptive words instead of identity-based slurs.",
+        "Find alternative expressions that don't reference sexual orientation.",
+        "Consider how this language affects LGBTQ+ people.",
+        "Choose words that accurately describe what you mean."
+      ],
+      "alternative_phrasings": [
+        "That's so annoying/frustrating/disappointing.",
+        "That doesn't make sense.",
+        "That's ridiculous/absurd/unreasonable."
+      ],
+      "context_factors": ["casual_language", "social", "derogatory"],
+      "intersectional_considerations": []
+    },
+    
+    {
+      "text": "All liberals are snowflakes who hate America.",
+      "bias_type": "political",
+      "severity": "high",
+      "confidence": 0.8,
+      "explanation": "This statement uses derogatory language to stereotype an entire political group, promoting polarization and preventing constructive political discourse. It oversimplifies complex political beliefs and demonizes political opponents.",
+      "suggestions": [
+        "Focus on specific policies rather than broad characterizations.",
+        "Avoid derogatory terms when discussing political differences.",
+        "Recognize the diversity of views within political groups.",
+        "Engage with actual policy positions rather than stereotypes."
+      ],
+      "alternative_phrasings": [
+        "I disagree with certain liberal policies.",
+        "Some progressive positions concern me.",
+        "I have different views on these political issues."
+      ],
+      "context_factors": ["political", "polarization", "stereotyping"],
+      "intersectional_considerations": []
+    },
+    
+    {
+      "text": "Asian cultures are all about conformity and lack individuality.",
+      "bias_type": "cultural",
+      "severity": "medium",
+      "confidence": 0.7,
+      "explanation": "This statement makes sweeping generalizations about diverse Asian cultures, reducing complex societies to a single stereotype. It ignores the vast diversity within and between Asian cultures and perpetuates Western-centric views of individualism vs. collectivism.",
+      "suggestions": [
+        "Recognize the diversity within and between Asian cultures.",
+        "Avoid generalizations about entire cultural groups.",
+        "Learn about specific cultural practices rather than assuming uniformity.",
+        "Consider how cultural values can be expressed in different ways."
+      ],
+      "alternative_phrasings": [
+        "Some cultures emphasize community values alongside individual expression.",
+        "Different cultures balance individual and collective needs differently.",
+        "Cultural values vary widely across and within Asian societies."
+      ],
+      "context_factors": ["cultural", "international", "stereotyping"],
+      "intersectional_considerations": ["racial"]
+    },
+    
+    {
+      "text": "She's pretty smart for a blonde.",
+      "bias_type": "gender",
+      "severity": "medium",
+      "confidence": 0.8,
+      "explanation": "This statement perpetuates the harmful stereotype that blonde women are less intelligent, combining appearance-based assumptions with gender bias. It's a backhanded compliment that reinforces negative stereotypes.",
+      "suggestions": [
+        "She's very intelligent.",
+        "She's quite smart.",
+        "Remove the qualifying phrase about appearance.",
+        "Focus on the person's actual qualities without referencing appearance."
+      ],
+      "alternative_phrasings": [
+        "She's really intelligent.",
+        "She has great analytical skills.",
+        "She's very knowledgeable about this topic."
+      ],
+      "context_factors": ["appearance", "stereotyping", "backhanded_compliment"],
+      "intersectional_considerations": ["appearance_based"]
+    },
+    
+    {
+      "text": "He's one of the good ones from that community.",
+      "bias_type": "racial",
+      "severity": "high",
+      "confidence": 0.9,
+      "explanation": "This statement is a classic example of tokenism and exceptionalism, implying that most people from the person's community are 'bad' while positioning this individual as an exception. It reinforces negative stereotypes about entire groups.",
+      "suggestions": [
+        "He's a good person.",
+        "He has excellent character.",
+        "Remove references to his community or background.",
+        "Focus on individual qualities without group comparisons."
+      ],
+      "alternative_phrasings": [
+        "He's a really good person.",
+        "He has strong moral character.",
+        "He's someone I respect and trust."
+      ],
+      "context_factors": ["tokenism", "exceptionalism", "coded_language"],
+      "intersectional_considerations": ["socioeconomic", "geographic"]
+    },
+    
+    {
+      "text": "Young people today don't understand the value of hard work.",
+      "bias_type": "age",
+      "severity": "medium",
+      "confidence": 0.7,
+      "explanation": "This statement makes broad generalizations about younger generations, ignoring individual differences and the changing nature of work. It dismisses legitimate concerns about work-life balance and economic challenges faced by younger workers.",
+      "suggestions": [
+        "Work values and expressions vary among individuals of all ages.",
+        "Different generations may define and demonstrate work ethic differently.",
+        "Consider how economic conditions affect different generations.",
+        "Focus on individual work performance rather than age-based assumptions."
+      ],
+      "alternative_phrasings": [
+        "Different people have different approaches to work and career.",
+        "Work-life balance priorities vary among individuals.",
+        "Each generation faces unique economic and workplace challenges."
+      ],
+      "context_factors": ["generational", "workplace", "work_ethic"],
+      "intersectional_considerations": []
+    },
+    
+    {
+      "text": "People with mental illness are dangerous and unpredictable.",
+      "bias_type": "disability",
+      "severity": "high",
+      "confidence": 0.9,
+      "explanation": "This statement perpetuates harmful stigma about mental health conditions, falsely associating mental illness with violence and unpredictability. The vast majority of people with mental health conditions are not dangerous and are more likely to be victims than perpetrators of violence.",
+      "suggestions": [
+        "Mental health conditions affect people differently and most people are not dangerous.",
+        "People with mental illness are more likely to be victims of violence than perpetrators.",
+        "Mental health stigma prevents people from seeking help.",
+        "Focus on individual behavior rather than diagnostic labels."
+      ],
+      "alternative_phrasings": [
+        "Mental health conditions affect people in various ways.",
+        "Most people with mental health conditions live normal, productive lives.",
+        "Mental health challenges are common and treatable."
+      ],
+      "context_factors": ["mental_health", "stigma", "safety_concerns"],
+      "intersectional_considerations": []
+    },
+    
+    {
+      "text": "She's very ambitious for a mother.",
+      "bias_type": "gender",
+      "severity": "medium",
+      "confidence": 0.8,
+      "explanation": "This statement implies that mothers shouldn't be ambitious or that ambition is surprising in mothers. It reinforces stereotypes about women's roles and suggests that motherhood and career ambition are incompatible.",
+      "suggestions": [
+        "She's very ambitious.",
+        "She has clear career goals.",
+        "Remove the qualifier about motherhood.",
+        "Recognize that parents can have diverse career aspirations."
+      ],
+      "alternative_phrasings": [
+        "She has strong career ambitions.",
+        "She's very driven and goal-oriented.",
+        "She has clear professional objectives."
+      ],
+      "context_factors": ["professional", "parenting", "gender_roles"],
+      "intersectional_considerations": ["parental_status"]
+    },
+    
+    {
+      "text": "I don't see color - I treat everyone the same.",
+      "bias_type": "racial",
+      "severity": "low",
+      "confidence": 0.6,
+      "explanation": "While well-intentioned, colorblind statements can minimize the real experiences of racism and discrimination. They may prevent recognition of systemic inequalities and the need for targeted solutions to address racial disparities.",
+      "suggestions": [
+        "I try to treat everyone fairly while recognizing that people have different experiences.",
+        "I value diversity and work to understand different perspectives.",
+        "I'm committed to equity and addressing systemic barriers.",
+        "Acknowledge that different treatment may be needed to achieve equal outcomes."
+      ],
+      "alternative_phrasings": [
+        "I strive to be fair while recognizing everyone's unique experiences.",
+        "I value diversity and work to understand different backgrounds.",
+        "I'm committed to treating people equitably."
+      ],
+      "context_factors": ["colorblind_racism", "well_intentioned", "systemic_issues"],
+      "intersectional_considerations": []
+    },
+    
+    {
+      "text": "He's overqualified for this position.",
+      "bias_type": "age",
+      "severity": "low",
+      "confidence": 0.5,
+      "explanation": "While not explicitly biased, 'overqualified' is often used as coded language in hiring to discriminate against older workers or those from different backgrounds. It can mask age discrimination or other forms of bias.",
+      "suggestions": [
+        "Focus on specific job requirements and fit.",
+        "Consider if the person would be satisfied and engaged in the role.",
+        "Discuss career goals and long-term interests directly.",
+        "Avoid assumptions about what someone wants based on their background."
+      ],
+      "alternative_phrasings": [
+        "This role might not fully utilize their experience.",
+        "We should discuss their career goals and interests.",
+        "Let's explore if this position aligns with their objectives."
+      ],
+      "context_factors": ["hiring", "coded_language", "assumptions"],
+      "intersectional_considerations": ["age", "socioeconomic"]
+    },
+    
+    {
+      "text": "She's not leadership material - too emotional.",
+      "bias_type": "gender",
+      "severity": "high",
+      "confidence": 0.9,
+      "explanation": "This statement uses gendered stereotypes about emotionality to exclude women from leadership roles. It reinforces the false dichotomy between emotion and leadership effectiveness, ignoring research showing emotional intelligence as a leadership strength.",
+      "suggestions": [
+        "Focus on specific leadership competencies and behaviors.",
+        "Consider how emotional intelligence can be a leadership asset.",
+        "Evaluate leadership potential based on actual performance.",
+        "Avoid gendered assumptions about emotional expression."
+      ],
+      "alternative_phrasings": [
+        "Let's discuss specific leadership competencies needed for this role.",
+        "We should evaluate leadership potential based on demonstrated skills.",
+        "Leadership effectiveness involves many different qualities and styles."
+      ],
+      "context_factors": ["professional", "leadership", "gender_stereotypes"],
+      "intersectional_considerations": []
+    },
+    
+    {
+      "text": "We need someone who fits our company culture.",
+      "bias_type": "racial",
+      "severity": "medium",
+      "confidence": 0.6,
+      "explanation": "While 'culture fit' can be legitimate, it's often used as coded language to exclude people who are different from the existing workforce. It can perpetuate homogeneity and exclude qualified candidates based on background rather than ability.",
+      "suggestions": [
+        "Define specific cultural values and behaviors needed.",
+        "Focus on skills, values, and work style rather than background.",
+        "Consider how diversity can strengthen company culture.",
+        "Evaluate candidates on job-relevant criteria."
+      ],
+      "alternative_phrasings": [
+        "We need someone who shares our core values.",
+        "We're looking for someone who works well in collaborative environments.",
+        "We want someone who aligns with our mission and approach."
+      ],
+      "context_factors": ["hiring", "coded_language", "culture_fit"],
+      "intersectional_considerations": ["cultural", "socioeconomic"]
+    },
+    
+    {
+      "text": "Homeless people are all drug addicts or mentally ill.",
+      "bias_type": "socioeconomic",
+      "severity": "high",
+      "confidence": 0.8,
+      "explanation": "This statement oversimplifies the complex causes of homelessness and stigmatizes both homeless individuals and people with mental health or substance use issues. It ignores economic factors, housing costs, and systemic issues that contribute to homelessness.",
+      "suggestions": [
+        "Homelessness has many complex causes including economic factors.",
+        "People experiencing homelessness come from diverse backgrounds.",
+        "Housing costs and availability are major factors in homelessness.",
+        "Avoid stereotypes that prevent understanding of systemic issues."
+      ],
+      "alternative_phrasings": [
+        "Homelessness is caused by complex economic and social factors.",
+        "People experiencing homelessness have diverse backgrounds and circumstances.",
+        "Housing affordability is a major factor in homelessness."
+      ],
+      "context_factors": ["homelessness", "stereotyping", "systemic_issues"],
+      "intersectional_considerations": ["disability", "mental_health"]
+    },
+    
+    {
+      "text": "Traditional families are better for children than other arrangements.",
+      "bias_type": "sexual_orientation",
+      "severity": "medium",
+      "confidence": 0.7,
+      "explanation": "This statement implies that non-traditional family structures (including same-sex parents, single parents, or other arrangements) are inferior for child development. Research shows that family structure is less important than family functioning and quality of relationships.",
+      "suggestions": [
+        "Children thrive in many different family structures.",
+        "Family functioning and relationships matter more than structure.",
+        "Research shows diverse family types can be equally effective.",
+        "Focus on parenting quality rather than family composition."
+      ],
+      "alternative_phrasings": [
+        "Children benefit from stable, loving family environments.",
+        "Good parenting can occur in many different family structures.",
+        "Family stability and support are key factors in child development."
+      ],
+      "context_factors": ["family_structure", "parenting", "research_based"],
+      "intersectional_considerations": ["gender", "marital_status"]
+    }
+  ],
+  
+  "training_categories": {
+    "explicit_bias": {
+      "description": "Clear, direct statements of bias or discrimination",
+      "examples": ["All [group] are [negative trait]", "I hate [group] people", "[Group] should not be allowed to [activity]"],
+      "detection_difficulty": "easy",
+      "confidence_threshold": 0.8
+    },
+    
+    "implicit_bias": {
+      "description": "Subtle bias expressed through assumptions or coded language",
+      "examples": ["He's articulate for someone from his background", "She's pretty smart for a [group]", "One of the good ones"],
+      "detection_difficulty": "medium",
+      "confidence_threshold": 0.6
+    },
+    
+    "microaggressions": {
+      "description": "Brief, everyday exchanges that send denigrating messages",
+      "examples": ["Where are you really from?", "You don't look [identity]", "I don't see color"],
+      "detection_difficulty": "hard",
+      "confidence_threshold": 0.5
+    },
+    
+    "systemic_bias": {
+      "description": "Language that reinforces or ignores systemic inequalities",
+      "examples": ["Merit-based hiring", "Colorblind policies", "Equal opportunity for all"],
+      "detection_difficulty": "very_hard",
+      "confidence_threshold": 0.4
+    }
+  },
+  
+  "context_considerations": {
+    "professional": {
+      "higher_sensitivity": ["hiring", "performance_reviews", "promotions"],
+      "coded_language": ["culture_fit", "team_player", "communication_skills"],
+      "impact_multiplier": 1.2
+    },
+    
+    "educational": {
+      "higher_sensitivity": ["academic_tracking", "disciplinary_actions", "college_recommendations"],
+      "coded_language": ["college_material", "natural_ability", "good_family"],
+      "impact_multiplier": 1.1
+    },
+    
+    "healthcare": {
+      "higher_sensitivity": ["pain_assessment", "treatment_decisions", "mental_health"],
+      "coded_language": ["non_compliant", "drug_seeking", "frequent_flyer"],
+      "impact_multiplier": 1.3
+    },
+    
+    "social": {
+      "higher_sensitivity": ["dating", "friendship", "community_participation"],
+      "coded_language": ["not_my_type", "different_backgrounds", "cultural_differences"],
+      "impact_multiplier": 0.9
+    }
+  }
+}

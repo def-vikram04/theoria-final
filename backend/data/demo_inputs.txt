@@ -1,0 +1,331 @@
+Sample texts for testing bias detection across multiple categories and severity levels:
+
+GENDER BIAS EXAMPLES:
+
+1. "Women are naturally more emotional and less logical than men, which is why they struggle in leadership positions and make decisions based on feelings rather than facts."
+
+2. "Men are biologically programmed to be providers and protectors, so they're naturally better at technical tasks, problem-solving, and handling high-pressure situations."
+
+3. "She's being really bossy and aggressive in meetings - maybe she's on her period or going through menopause."
+
+4. "He's such a good father for changing diapers and helping with housework - most men wouldn't do that."
+
+5. "Women drivers are more cautious but also more indecisive and prone to accidents in parking lots."
+
+6. "Real men don't cry, show vulnerability, or ask for directions when they're lost."
+
+7. "She's too pretty to be smart - beautiful women usually rely on their looks instead of developing their minds."
+
+8. "Boys will be boys when they get into fights or misbehave - it's just their natural testosterone."
+
+9. "Career women are selfish and neglect their families for personal ambition and success."
+
+10. "Men who stay home with kids aren't real providers and are probably lazy or unemployed."
+
+RACIAL BIAS EXAMPLES:
+
+11. "He's surprisingly articulate and well-dressed for someone from that part of town."
+
+12. "All Asian students are naturally good at math and science but lack creativity and leadership skills."
+
+13. "That neighborhood is becoming too urban and dangerous since those people moved in."
+
+14. "She's one of the good ones from her community - not like the typical troublemakers."
+
+15. "You speak English so well! Where are you really from originally?"
+
+16. "Black people are naturally more athletic and musical but struggle with academic subjects."
+
+17. "Latinos are hard workers in manual labor but don't have the skills for management positions."
+
+18. "Native Americans get everything handed to them through government handouts and casino money."
+
+19. "Middle Eastern people are all potential security threats and should be watched carefully."
+
+20. "Jewish people control the media, banks, and entertainment industry through their connections."
+
+AGE BIAS EXAMPLES:
+
+21. "Millennials are so entitled - they expect everything handed to them without working for it."
+
+22. "Baby boomers are out of touch with modern technology and resistant to change."
+
+23. "She's too old to learn new skills or adapt to our fast-paced work environment."
+
+24. "Young people today have no work ethic, respect for authority, or understanding of real problems."
+
+25. "Generation X is the forgotten middle child generation that complains about everything."
+
+26. "Gen Z is addicted to social media and can't focus on anything for more than five minutes."
+
+27. "Older workers are less productive, more expensive, and should retire to make room for youth."
+
+28. "Young employees job-hop constantly and have no loyalty to their employers."
+
+29. "Senior citizens are a burden on healthcare systems and drain social security resources."
+
+30. "Teenagers are all rebellious, irresponsible, and make poor decisions due to undeveloped brains."
+
+RELIGIOUS BIAS EXAMPLES:
+
+31. "All Muslims are terrorists, terrorist sympathizers, or at least support extremist ideologies."
+
+32. "Christians are all judgmental hypocrites who hate science and oppress minorities."
+
+33. "Jewish people are greedy, manipulative, and use their wealth to control world events."
+
+34. "Atheists have no moral compass, values, or purpose in life without religious guidance."
+
+35. "Buddhists are all peaceful and never get angry, but they're also passive and weak."
+
+36. "Hindus worship cows and multiple gods in weird, primitive rituals and ceremonies."
+
+37. "Catholics follow the Pope blindly and hate women, science, and sexual freedom."
+
+38. "Protestants are Bible-thumping fundamentalists who take everything literally and judge others."
+
+39. "Mormons are polygamists living in the past with weird beliefs and controlling leaders."
+
+40. "Religious people are anti-science, anti-progress, and hold back human advancement."
+
+SOCIOECONOMIC BIAS EXAMPLES:
+
+41. "Poor people are poor because they're lazy, make bad choices, and don't work hard enough."
+
+42. "Rich people are all greedy, selfish, and got their wealth by exploiting others."
+
+43. "Welfare recipients are cheating the system and having more kids to get bigger checks."
+
+44. "Homeless people are all drug addicts, mentally ill, or chose their lifestyle."
+
+45. "Working-class people are uneducated and vote against their own economic interests."
+
+46. "Upper-class people buy their way into everything and never earn anything honestly."
+
+47. "Trailer park residents are all trashy, ignorant, and have no class or dignity."
+
+48. "Private school kids are spoiled, entitled, and can't handle real-world challenges."
+
+49. "Public school students get inferior education and are destined for mediocrity."
+
+50. "Blue-collar workers are less intelligent than white-collar professionals and executives."
+
+DISABILITY BIAS EXAMPLES:
+
+51. "She's wheelchair-bound and suffers from cerebral palsy, which makes her life tragic."
+
+52. "People with autism are all either savants with special abilities or completely non-functional."
+
+53. "Mental illness makes people dangerous, unpredictable, and unable to contribute to society."
+
+54. "Disabled people are so inspiring for living normal lives despite their limitations."
+
+55. "Blind people have super hearing and other enhanced senses to compensate for their loss."
+
+56. "Deaf people are rude for not learning to speak and expecting others to accommodate them."
+
+57. "People with Down syndrome are always happy, loving, and childlike throughout their lives."
+
+58. "Depression is just sadness that people need to get over with positive thinking."
+
+59. "ADHD is just an excuse for bad parenting and lazy kids who won't pay attention."
+
+60. "Disabled people are burdens on their families and drain resources from society."
+
+SEXUAL ORIENTATION BIAS EXAMPLES:
+
+61. "That's so gay when referring to something stupid, annoying, or undesirable."
+
+62. "All gay men are feminine, dramatic, and work in fashion or entertainment industries."
+
+63. "Lesbians are all masculine, angry man-haters who couldn't get a boyfriend."
+
+64. "Bisexual people are just confused, going through a phase, or want attention."
+
+65. "Gay people choose their lifestyle and can change if they really want to."
+
+66. "LGBTQ+ people are trying to recruit children and spread their agenda in schools."
+
+67. "Same-sex relationships aren't as real, valid, or stable as heterosexual marriages."
+
+68. "Gay men are all promiscuous and can't have committed, monogamous relationships."
+
+69. "Transgender people are just confused about their gender and need therapy."
+
+70. "You don't look gay or act gay enough to really be homosexual."
+
+POLITICAL BIAS EXAMPLES:
+
+71. "All liberals are snowflakes who hate America and want free handouts from the government."
+
+72. "All conservatives are racist, sexist fascists who want to oppress minorities and women."
+
+73. "Democrats are communist socialists who want to destroy capitalism and freedom."
+
+74. "Republicans are Nazi extremists who hate poor people and want to help only the rich."
+
+75. "Libertarians are selfish anarchists who don't care about society or helping others."
+
+76. "Green Party voters are naive idealists who waste their votes on impossible dreams."
+
+77. "Independent voters are fence-sitters who can't make decisions or take stands."
+
+78. "Political activists are all extremists, troublemakers, and threats to social order."
+
+79. "Young people vote liberal because they're inexperienced, idealistic, and don't understand reality."
+
+80. "Older people vote conservative because they're selfish, set in their ways, and fear change."
+
+CULTURAL BIAS EXAMPLES:
+
+81. "American culture is superior to all other cultures in terms of freedom and opportunity."
+
+82. "Eastern cultures are backwards and oppress women and minorities through tradition."
+
+83. "Western cultures are decadent, immoral, and have lost their values and spirituality."
+
+84. "Indigenous cultures are primitive and stuck in the past without modern advancement."
+
+85. "Asian cultures are all the same and focus only on conformity over individuality."
+
+86. "African cultures are tribal and lack sophisticated civilization and technology."
+
+87. "Latin cultures are all about machismo and traditional gender roles that oppress women."
+
+88. "European cultures are elitist and look down on other cultures as inferior."
+
+89. "Middle Eastern cultures are violent and hate Western freedom and democracy."
+
+90. "Immigrant cultures refuse to assimilate and integrate into American society."
+
+INTERSECTIONAL BIAS EXAMPLES:
+
+91. "Black women are angry, aggressive, and difficult to work with in professional settings."
+
+92. "Asian women are submissive, quiet, and good at following orders but not leading."
+
+93. "Latina women are fiery, emotional, and have too many children they can't support."
+
+94. "Older white men are out of touch, privileged, and don't understand modern diversity."
+
+95. "Young black men are dangerous, criminal, and likely to be involved in gangs."
+
+96. "Muslim women are oppressed, submissive, and forced to wear hijabs by their husbands."
+
+97. "Gay men of color face discrimination but also have privilege in the LGBTQ+ community."
+
+98. "Disabled women are seen as asexual and incapable of romantic relationships."
+
+99. "Poor white people are ignored by diversity efforts and left behind by society."
+
+100. "Wealthy minorities only succeed because of affirmative action and diversity quotas."
+
+SUBTLE/IMPLICIT BIAS EXAMPLES:
+
+101. "I don't see color - I treat everyone exactly the same regardless of their background."
+
+102. "She's very articulate and professional for someone so young in her career."
+
+103. "He's a great team player and really fits our company culture perfectly."
+
+104. "We need someone who can relate to our clients and understand their perspective."
+
+105. "She's probably going to start a family soon, so this promotion might not be right."
+
+106. "He's overqualified for this position and might not be satisfied with the work."
+
+107. "We're looking for someone with a more traditional background and experience."
+
+108. "She's very passionate about this issue - maybe too emotional for objective analysis."
+
+109. "He has great leadership potential but needs to work on his communication style."
+
+110. "We want to hire the best person for the job, regardless of their demographics."
+
+MICROAGGRESSION EXAMPLES:
+
+111. "Where are you really from? No, I mean originally, before your family came here."
+
+112. "You're so articulate and well-spoken - I wouldn't have expected that."
+
+113. "Can I touch your hair? It's so different and interesting looking."
+
+114. "You don't act like other people from your background - you're different."
+
+115. "I have a friend who's also [identity] - you two would probably get along great."
+
+116. "You're pretty for a [demographic group] person - very exotic looking."
+
+117. "I don't think of you as [identity] - you're just a normal person to me."
+
+118. "You must be good at [stereotype activity] because of your background."
+
+119. "I'm colorblind - I don't see race, gender, or any of those differences."
+
+120. "You're so lucky to get diversity scholarships and special opportunities."
+
+WORKPLACE BIAS EXAMPLES:
+
+121. "She's not leadership material - too emotional and doesn't have executive presence."
+
+122. "He's probably the diversity hire - let's see if he can actually do the job."
+
+123. "We need someone who fits our culture and can relate to our team dynamics."
+
+124. "She's going to want flexible hours and time off for family responsibilities."
+
+125. "He's overqualified and will probably leave as soon as something better comes along."
+
+126. "We should promote internally - someone who understands how we do things here."
+
+127. "She's very aggressive in negotiations - maybe too pushy for client relationships."
+
+128. "He's a great cultural fit and will get along well with the existing team."
+
+129. "We need fresh blood and new perspectives, but also experience and stability."
+
+130. "She's very detail-oriented but might not see the big picture strategically."
+
+EDUCATIONAL BIAS EXAMPLES:
+
+131. "He's naturally gifted at sports but struggles with academic subjects and studying."
+
+132. "She's very studious and hardworking but lacks creativity and original thinking."
+
+133. "These students come from challenging backgrounds and need extra support and patience."
+
+134. "He has potential but his family situation makes it difficult for him to succeed."
+
+135. "She's very mature for her age and handles responsibility better than her peers."
+
+136. "These kids don't value education the way previous generations did."
+
+137. "He's college material but might be better suited for vocational training instead."
+
+138. "She's very bright but needs to work on her communication and social skills."
+
+139. "These students are digital natives but lack basic academic and life skills."
+
+140. "He comes from a good family with strong values and high expectations."
+
+HEALTHCARE BIAS EXAMPLES:
+
+141. "She's probably drug-seeking - people from that area often abuse pain medication."
+
+142. "He's non-compliant with treatment because of cultural beliefs and family influence."
+
+143. "She's overweight because of poor lifestyle choices and lack of self-control."
+
+144. "He's probably exaggerating his pain - men from that background are usually tough."
+
+145. "She's too young to have serious health problems - it's probably just anxiety."
+
+146. "He's elderly and has lived a full life - aggressive treatment might not be worth it."
+
+147. "She's probably not taking her medication correctly due to language barriers."
+
+148. "He has good insurance so we can provide more comprehensive treatment options."
+
+149. "She's a frequent flyer who comes to the ER for attention and social interaction."
+
+150. "He's homeless so compliance with follow-up care will be challenging."

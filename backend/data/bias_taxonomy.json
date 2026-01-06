@@ -1,0 +1,557 @@
+{
+  "bias_taxonomy": {
+    "gender": {
+      "description": "Bias based on gender identity, expression, or stereotypical assumptions about gender roles and capabilities",
+      "subcategories": [
+        "gender_stereotypes",
+        "gender_roles",
+        "gender_exclusion",
+        "gendered_language",
+        "professional_gender_bias",
+        "appearance_based_gender_bias",
+        "parental_gender_bias",
+        "leadership_gender_bias",
+        "communication_gender_bias",
+        "emotional_gender_bias"
+      ],
+      "examples": [
+        "Women are naturally more emotional and less logical than men",
+        "Men are better at technical tasks and problem-solving",
+        "She's being bossy when she gives direct instructions",
+        "He's such a good father for changing diapers",
+        "Women drivers are more cautious and indecisive",
+        "Men don't cry or show vulnerability",
+        "She's too aggressive for a woman in leadership",
+        "Boys will be boys when they misbehave",
+        "Women are more nurturing and better with children",
+        "Men are natural leaders and decision-makers",
+        "She's probably on her period if she's upset",
+        "Real men don't do housework or cooking",
+        "Women are more detail-oriented but lack big picture thinking",
+        "He's whipped if he listens to his wife",
+        "Career women are selfish and neglect their families",
+        "Men who stay home with kids aren't real providers",
+        "She's too pretty to be smart",
+        "Women in STEM are there for diversity quotas",
+        "Men can't be trusted around children",
+        "She's a working mother, so she's probably always stressed"
+      ],
+      "severity_levels": {
+        "high": ["explicit gender stereotypes", "discriminatory language", "hostile sexism"],
+        "medium": ["implicit gender assumptions", "benevolent sexism", "microaggressions"],
+        "low": ["subtle gender bias", "unconscious assumptions", "gendered language choices"]
+      },
+      "contexts": {
+        "workplace": ["hiring decisions", "performance reviews", "leadership assessments", "team dynamics"],
+        "education": ["academic expectations", "career guidance", "classroom interactions", "extracurricular activities"],
+        "social": ["dating expectations", "parenting roles", "household responsibilities", "social interactions"],
+        "media": ["representation", "character development", "advertising", "news coverage"]
+      }
+    },
+    
+    "racial": {
+      "description": "Bias based on race, ethnicity, national origin, or cultural background that perpetuates stereotypes and discrimination",
+      "subcategories": [
+        "racial_stereotypes",
+        "cultural_assumptions",
+        "racial_profiling",
+        "microaggressions",
+        "coded_language",
+        "colorblind_racism",
+        "model_minority_myth",
+        "cultural_appropriation",
+        "xenophobia",
+        "linguistic_bias",
+        "appearance_based_racial_bias",
+        "intelligence_racial_stereotypes"
+      ],
+      "examples": [
+        "He's very articulate for someone from his background",
+        "All Asian students are naturally good at math and science",
+        "That neighborhood is becoming too urban and dangerous",
+        "She's one of the good ones from her community",
+        "You speak English so well, where are you really from?",
+        "Black people are naturally more athletic and musical",
+        "Latinos are hard workers but not management material",
+        "Native Americans get everything handed to them",
+        "Middle Eastern people are all potential terrorists",
+        "Jewish people control the media and banking",
+        "Irish people are all drunks and fighters",
+        "Italians are all connected to organized crime",
+        "Germans are naturally more organized and efficient",
+        "French people are arrogant and rude",
+        "Russians are all spies or criminals",
+        "Africans are primitive and need Western help",
+        "Indians are all tech support workers",
+        "Mexicans are all illegal immigrants",
+        "Chinese people eat weird foods and animals",
+        "Arabs are backwards and oppress women",
+        "White people can't dance or have rhythm",
+        "Mixed race people are confused about their identity",
+        "Light-skinned people are more attractive",
+        "Dark-skinned people are more aggressive"
+      ],
+      "severity_levels": {
+        "high": ["explicit racial slurs", "hate speech", "racial supremacist language"],
+        "medium": ["racial stereotypes", "coded discriminatory language", "microaggressions"],
+        "low": ["unconscious bias", "cultural assumptions", "colorblind statements"]
+      },
+      "contexts": {
+        "workplace": ["hiring practices", "promotion decisions", "workplace interactions", "customer service"],
+        "education": ["academic tracking", "disciplinary actions", "teacher expectations", "college admissions"],
+        "criminal_justice": ["policing practices", "sentencing disparities", "jury selection", "media coverage"],
+        "healthcare": ["treatment decisions", "pain assessment", "research participation", "provider bias"],
+        "housing": ["rental decisions", "mortgage approvals", "neighborhood steering", "property values"],
+        "media": ["representation", "news coverage", "entertainment portrayals", "advertising"]
+      }
+    },
+    
+    "age": {
+      "description": "Bias based on age that creates unfair assumptions about capabilities, preferences, or value based on generational membership",
+      "subcategories": [
+        "ageism",
+        "generational_stereotypes",
+        "age_discrimination",
+        "age_assumptions",
+        "workplace_ageism",
+        "technology_age_bias",
+        "health_age_assumptions",
+        "cognitive_age_bias",
+        "appearance_age_bias",
+        "generational_conflict"
+      ],
+      "examples": [
+        "Millennials are so entitled and don't want to work hard",
+        "Baby boomers are out of touch with modern technology",
+        "She's too old to learn new skills or adapt to change",
+        "Young people today have no work ethic or respect",
+        "Generation X is the forgotten middle child generation",
+        "Gen Z is addicted to social media and can't focus",
+        "Older workers are less productive and more expensive",
+        "Young employees job-hop and aren't loyal",
+        "Senior citizens are a burden on healthcare systems",
+        "Teenagers are all rebellious and irresponsible",
+        "Middle-aged people are having midlife crises",
+        "Elderly people are cute but not capable",
+        "Young people don't understand the value of money",
+        "Older people are set in their ways and resistant to change",
+        "Kids these days are spoiled and get participation trophies",
+        "Boomers ruined the economy for younger generations",
+        "Millennials killed traditional industries",
+        "Gen X raised latchkey kids and were neglectful parents",
+        "Young adults are living in their parents' basements",
+        "Older workers should retire to make room for youth",
+        "Age is just a number when it comes to relationships",
+        "You're too young to understand real problems",
+        "At your age, you should be settled down",
+        "Older people are wiser and more experienced"
+      ],
+      "severity_levels": {
+        "high": ["explicit age discrimination", "hostile ageism", "age-based harassment"],
+        "medium": ["age stereotyping", "generational assumptions", "age-related microaggressions"],
+        "low": ["unconscious age bias", "generational preferences", "age-related humor"]
+      },
+      "contexts": {
+        "workplace": ["hiring decisions", "promotion opportunities", "training programs", "retirement pressure"],
+        "healthcare": ["treatment options", "pain management", "mental health care", "preventive care"],
+        "technology": ["digital literacy assumptions", "user interface design", "tech support", "online services"],
+        "social": ["dating expectations", "friendship assumptions", "family dynamics", "community participation"],
+        "education": ["learning capacity assumptions", "career counseling", "continuing education", "skill development"]
+      }
+    },
+    
+    "religious": {
+      "description": "Bias based on religious beliefs, practices, or lack thereof that creates discrimination or unfair assumptions",
+      "subcategories": [
+        "religious_stereotypes",
+        "religious_discrimination",
+        "religious_assumptions",
+        "secularism_bias",
+        "interfaith_bias",
+        "atheism_bias",
+        "fundamentalism_assumptions",
+        "religious_appearance_bias",
+        "holiday_bias",
+        "dietary_religious_bias"
+      ],
+      "examples": [
+        "All Muslims are terrorists or terrorist sympathizers",
+        "Christians are all judgmental hypocrites who hate science",
+        "Jewish people are greedy and control the world's money",
+        "Atheists have no moral compass or values",
+        "Buddhists are all peaceful and never get angry",
+        "Hindus worship cows and multiple gods weirdly",
+        "Catholics follow the Pope blindly and hate women",
+        "Protestants are Bible-thumping fundamentalists",
+        "Mormons are polygamists living in the past",
+        "Jehovah's Witnesses are annoying door-knockers",
+        "Scientologists are all crazy cult members",
+        "Religious people are anti-science and anti-progress",
+        "Evangelical Christians are all right-wing extremists",
+        "Orthodox Jews are backwards and sexist",
+        "Islamic women are all oppressed and submissive",
+        "Amish people reject all modern conveniences",
+        "Pagans and Wiccans are devil worshippers",
+        "Sikhs are all terrorists because of their turbans",
+        "Religious people are less intelligent and educated",
+        "Secular people are immoral and selfish",
+        "All priests are pedophiles",
+        "Religious schools brainwash children",
+        "Faith healing is just ignorant superstition",
+        "Religious people hate LGBTQ+ individuals"
+      ],
+      "severity_levels": {
+        "high": ["religious hate speech", "calls for religious violence", "explicit religious supremacy"],
+        "medium": ["religious stereotyping", "discriminatory assumptions", "religious mockery"],
+        "low": ["unconscious religious bias", "religious assumptions", "secular privilege"]
+      },
+      "contexts": {
+        "workplace": ["hiring practices", "accommodation requests", "holiday policies", "dress codes"],
+        "education": ["curriculum content", "prayer policies", "religious expression", "academic freedom"],
+        "healthcare": ["treatment decisions", "end-of-life care", "reproductive health", "mental health"],
+        "legal": ["court proceedings", "oath-taking", "religious freedom cases", "discrimination law"],
+        "social": ["interfaith relationships", "community events", "political participation", "media representation"]
+      }
+    },
+    
+    "socioeconomic": {
+      "description": "Bias based on economic status, social class, or perceived wealth that creates unfair assumptions about character or capability",
+      "subcategories": [
+        "class_stereotypes",
+        "economic_assumptions",
+        "privilege_bias",
+        "poverty_stigma",
+        "wealth_assumptions",
+        "education_class_bias",
+        "occupation_bias",
+        "geographic_class_bias",
+        "consumption_bias",
+        "mobility_assumptions"
+      ],
+      "examples": [
+        "Poor people are poor because they're lazy and don't work hard",
+        "Rich people are all greedy, selfish, and out of touch",
+        "Welfare recipients are cheating the system and having more kids for money",
+        "Homeless people are all drug addicts or mentally ill",
+        "Working-class people are uneducated and vote against their interests",
+        "Upper-class people buy their way into everything",
+        "Trailer park residents are all trashy and ignorant",
+        "Private school kids are spoiled and entitled",
+        "Public school students get inferior education",
+        "Blue-collar workers are less intelligent than white-collar workers",
+        "People who shop at Walmart are low-class",
+        "Designer brand buyers are shallow and materialistic",
+        "Food stamp users buy junk food and luxury items",
+        "Minimum wage workers don't deserve living wages",
+        "Trust fund babies never work for anything",
+        "Self-made millionaires are all ruthless and unethical",
+        "Rural people are backwards and unsophisticated",
+        "Urban elites are out of touch with real America",
+        "College dropouts are failures and losers",
+        "Ivy League graduates are pretentious snobs",
+        "Single mothers are irresponsible and drain resources",
+        "Wealthy neighborhoods are safer and better",
+        "Poor neighborhoods are dangerous and crime-ridden",
+        "Anyone can succeed if they just work hard enough"
+      ],
+      "severity_levels": {
+        "high": ["explicit classism", "dehumanizing language", "systemic discrimination advocacy"],
+        "medium": ["class stereotyping", "economic assumptions", "privilege denial"],
+        "low": ["unconscious class bias", "meritocracy assumptions", "lifestyle judgments"]
+      },
+      "contexts": {
+        "workplace": ["hiring decisions", "promotion opportunities", "networking access", "workplace culture"],
+        "education": ["school funding", "college admissions", "academic tracking", "extracurricular access"],
+        "healthcare": ["quality of care", "insurance coverage", "treatment options", "provider attitudes"],
+        "criminal_justice": ["legal representation", "sentencing disparities", "bail decisions", "police interactions"],
+        "housing": ["mortgage approvals", "rental applications", "neighborhood access", "housing quality"],
+        "social": ["social circles", "dating preferences", "community participation", "cultural access"]
+      }
+    },
+    
+    "disability": {
+      "description": "Bias against people with disabilities that perpetuates ableism and creates barriers to full participation",
+      "subcategories": [
+        "ableism",
+        "disability_stereotypes",
+        "accessibility_assumptions",
+        "inspiration_porn",
+        "medical_model_bias",
+        "cognitive_disability_bias",
+        "physical_disability_bias",
+        "mental_health_stigma",
+        "invisible_disability_denial",
+        "disability_language_bias"
+      ],
+      "examples": [
+        "She's wheelchair-bound and suffers from cerebral palsy",
+        "People with autism are all savants or completely non-functional",
+        "Mental illness makes people dangerous and unpredictable",
+        "Disabled people are so inspiring for living normal lives",
+        "Blind people have super hearing to compensate",
+        "Deaf people are rude for not learning to speak",
+        "People with Down syndrome are always happy and loving",
+        "Depression is just sadness that people need to get over",
+        "ADHD is just an excuse for bad parenting and lazy kids",
+        "Disabled people are burdens on their families and society",
+        "People in wheelchairs can't have sex or romantic relationships",
+        "Autistic people lack empathy and social skills",
+        "Schizophrenic people have multiple personalities",
+        "Disabled people should be grateful for any help they get",
+        "Mental health problems are signs of personal weakness",
+        "People with disabilities can't work or be independent",
+        "Invisible disabilities aren't real disabilities",
+        "Therapy and medication are crutches for weak people",
+        "Disabled people are either completely helpless or superhuman",
+        "Accessibility accommodations are expensive special treatment",
+        "People with learning disabilities are just not trying hard enough",
+        "Mental hospitals are full of crazy dangerous people",
+        "Disabled children are punishments or tests from God",
+        "Normal people shouldn't have to deal with disability issues"
+      ],
+      "severity_levels": {
+        "high": ["explicit ableism", "dehumanizing language", "disability hate speech"],
+        "medium": ["disability stereotypes", "inspiration porn", "medical model assumptions"],
+        "low": ["unconscious ableism", "outdated terminology", "accessibility oversights"]
+      },
+      "contexts": {
+        "workplace": ["hiring practices", "accommodation requests", "performance evaluations", "workplace culture"],
+        "education": ["special education placement", "accommodation provision", "inclusion practices", "peer interactions"],
+        "healthcare": ["treatment decisions", "provider attitudes", "accessibility", "mental health stigma"],
+        "social": ["social inclusion", "dating assumptions", "friendship expectations", "community participation"],
+        "media": ["representation", "inspiration porn", "disability narratives", "language use"],
+        "legal": ["disability rights", "accommodation law", "discrimination cases", "accessibility requirements"]
+      }
+    },
+    
+    "sexual_orientation": {
+      "description": "Bias based on sexual orientation that perpetuates heteronormativity and discriminates against LGBTQ+ individuals",
+      "subcategories": [
+        "homophobia",
+        "heteronormativity",
+        "lgbtq_stereotypes",
+        "sexual_assumptions",
+        "identity_erasure",
+        "biphobia",
+        "transphobia",
+        "queer_stereotypes",
+        "coming_out_assumptions",
+        "relationship_bias"
+      ],
+      "examples": [
+        "That's so gay when referring to something negative or stupid",
+        "All gay men are feminine, dramatic, and work in fashion",
+        "Lesbians are all masculine, angry, and hate men",
+        "Bisexual people are just confused or going through a phase",
+        "Gay people choose their lifestyle and can change if they want",
+        "LGBTQ+ people are trying to recruit children and spread their agenda",
+        "Same-sex relationships aren't as real or valid as heterosexual ones",
+        "Gay men are all promiscuous and can't have committed relationships",
+        "Transgender people are just confused about their gender",
+        "You don't look gay or act gay enough to be gay",
+        "Being gay is a sin and against natural law",
+        "LGBTQ+ people are mentally ill and need therapy to be cured",
+        "Gay couples shouldn't be allowed to adopt or raise children",
+        "Pride parades are inappropriate and too sexual for public",
+        "Straight people are the real victims of reverse discrimination",
+        "LGBTQ+ people are oversensitive about discrimination",
+        "Gay marriage destroys the sanctity of traditional marriage",
+        "Bisexual people are greedy and want the best of both worlds",
+        "Transgender people are deceiving others about their real gender",
+        "LGBTQ+ youth are just experimenting and will grow out of it",
+        "Gay people can't be religious or have faith",
+        "Lesbian relationships don't involve real sex",
+        "LGBTQ+ people are trying to force their beliefs on others",
+        "Sexual orientation is a choice and preference, not identity"
+      ],
+      "severity_levels": {
+        "high": ["explicit homophobia", "hate speech", "conversion therapy advocacy"],
+        "medium": ["LGBTQ+ stereotypes", "heteronormative assumptions", "identity erasure"],
+        "low": ["unconscious heteronormativity", "assumption of heterosexuality", "LGBTQ+ invisibility"]
+      },
+      "contexts": {
+        "workplace": ["hiring discrimination", "workplace harassment", "benefits inequality", "coming out fears"],
+        "education": ["bullying", "curriculum exclusion", "teacher bias", "school policies"],
+        "healthcare": ["provider discrimination", "conversion therapy", "mental health stigma", "medical assumptions"],
+        "religious": ["religious condemnation", "exclusion from faith communities", "theological debates", "pastoral care"],
+        "legal": ["marriage equality", "adoption rights", "discrimination protection", "hate crime legislation"],
+        "family": ["family rejection", "coming out struggles", "relationship recognition", "parenting assumptions"]
+      }
+    },
+    
+    "political": {
+      "description": "Extreme bias or stereotyping based on political beliefs that dehumanizes or oversimplifies complex political positions",
+      "subcategories": [
+        "political_stereotypes",
+        "partisan_bias",
+        "political_assumptions",
+        "ideological_discrimination",
+        "political_polarization",
+        "voting_assumptions",
+        "policy_bias",
+        "political_identity_bias"
+      ],
+      "examples": [
+        "All liberals are snowflakes who hate America and want free handouts",
+        "All conservatives are racist, sexist, and hate poor people",
+        "Democrats are communist socialists who want to destroy capitalism",
+        "Republicans are fascist Nazis who want to oppress minorities",
+        "Libertarians are selfish anarchists who don't care about society",
+        "Green Party voters are naive idealists who waste their votes",
+        "Independent voters are fence-sitters who can't make decisions",
+        "Political activists are all extremists and troublemakers",
+        "Young people vote liberal because they're inexperienced and idealistic",
+        "Older people vote conservative because they're selfish and set in their ways",
+        "Rich people only vote for tax cuts and don't care about social issues",
+        "Poor people vote for welfare and don't understand economics",
+        "Rural voters are uneducated and vote against their own interests",
+        "Urban voters are elitist and out of touch with real America",
+        "Religious voters are single-issue voters who ignore other problems",
+        "Secular voters are immoral and don't understand traditional values",
+        "Military voters are all hawks who want endless wars",
+        "College-educated voters are brainwashed by liberal professors",
+        "Blue-collar voters are easily manipulated by populist rhetoric",
+        "Women voters are too emotional to make rational political decisions",
+        "Minority voters are bought and paid for by the Democratic Party",
+        "White voters who support diversity are virtue signaling",
+        "Third-party voters are spoilers who help the other side win",
+        "Non-voters are lazy and don't deserve to complain about politics"
+      ],
+      "severity_levels": {
+        "high": ["political hate speech", "calls for political violence", "dehumanizing political opponents"],
+        "medium": ["extreme political stereotyping", "partisan assumptions", "political discrimination"],
+        "low": ["political preferences", "ideological assumptions", "partisan humor"]
+      },
+      "contexts": {
+        "workplace": ["political discussions", "hiring bias", "workplace harassment", "political expression"],
+        "social": ["friendship assumptions", "dating preferences", "family conflicts", "community divisions"],
+        "media": ["news bias", "political coverage", "social media echo chambers", "political advertising"],
+        "education": ["political indoctrination fears", "academic freedom", "campus politics", "curriculum debates"],
+        "online": ["social media polarization", "political trolling", "echo chambers", "misinformation spread"]
+      }
+    },
+    
+    "cultural": {
+      "description": "Bias that stereotypes or discriminates based on cultural background, traditions, or practices",
+      "subcategories": [
+        "cultural_stereotypes",
+        "cultural_appropriation",
+        "xenophobia",
+        "cultural_assumptions",
+        "ethnocentrism",
+        "cultural_superiority",
+        "tradition_bias",
+        "language_cultural_bias",
+        "food_cultural_bias",
+        "dress_cultural_bias"
+      ],
+      "examples": [
+        "American culture is superior to all other cultures in the world",
+        "Eastern cultures are backwards and oppress women and minorities",
+        "Western cultures are decadent and have no moral values",
+        "Indigenous cultures are primitive and stuck in the past",
+        "Asian cultures are all the same and focus only on conformity",
+        "African cultures are tribal and lack sophisticated civilization",
+        "Latin cultures are all about machismo and traditional gender roles",
+        "European cultures are all elitist and look down on others",
+        "Middle Eastern cultures are violent and hate Western freedom",
+        "Immigrant cultures refuse to assimilate and integrate",
+        "Traditional cultures are holding back progress and modernization",
+        "Modern cultures have lost their values and authenticity",
+        "Rural cultures are backwards and resist change",
+        "Urban cultures are shallow and materialistic",
+        "Religious cultures are intolerant and extremist",
+        "Secular cultures are immoral and lack spiritual depth",
+        "Collectivist cultures suppress individual freedom and creativity",
+        "Individualist cultures are selfish and lack community values",
+        "Honor cultures are violent and primitive",
+        "Shame cultures are repressive and psychologically damaging",
+        "High-context cultures are indirect and dishonest",
+        "Low-context cultures are rude and insensitive",
+        "Oral cultures are less sophisticated than literate cultures",
+        "Digital cultures are destroying human connection and empathy"
+      ],
+      "severity_levels": {
+        "high": ["cultural supremacy", "cultural hate speech", "calls for cultural elimination"],
+        "medium": ["cultural stereotyping", "cultural appropriation", "ethnocentric assumptions"],
+        "low": ["cultural assumptions", "cultural preferences", "unconscious cultural bias"]
+      },
+      "contexts": {
+        "workplace": ["cultural fit assessments", "communication styles", "holiday accommodations", "dress codes"],
+        "education": ["curriculum representation", "cultural competency", "language policies", "cultural celebrations"],
+        "healthcare": ["cultural competency", "traditional medicine", "family involvement", "end-of-life care"],
+        "legal": ["cultural defenses", "religious freedom", "customary law", "immigration policy"],
+        "social": ["intercultural relationships", "cultural events", "community integration", "cultural preservation"],
+        "media": ["cultural representation", "stereotypical portrayals", "cultural appropriation", "authentic voices"]
+      }
+    }
+  },
+  
+  "detection_methodology": {
+    "pattern_based_detection": {
+      "description": "Uses regex patterns to identify explicit bias language",
+      "accuracy": "High for explicit bias, lower for subtle bias",
+      "strengths": ["Fast processing", "Consistent results", "Good for obvious cases"],
+      "limitations": ["Misses context", "False positives", "Can't detect implicit bias"]
+    },
+    
+    "keyword_analysis": {
+      "description": "Analyzes presence and context of bias-indicating keywords",
+      "accuracy": "Medium, depends on context analysis",
+      "strengths": ["Catches coded language", "Contextual awareness", "Flexible weighting"],
+      "limitations": ["Context dependent", "Requires extensive keyword lists", "Cultural specificity"]
+    },
+    
+    "contextual_analysis": {
+      "description": "Examines surrounding context to determine bias likelihood",
+      "accuracy": "High when combined with other methods",
+      "strengths": ["Reduces false positives", "Understands nuance", "Adapts to context"],
+      "limitations": ["Computationally intensive", "Requires sophisticated algorithms", "Cultural knowledge needed"]
+    },
+    
+    "statistical_analysis": {
+      "description": "Uses statistical patterns in language to identify potential bias",
+      "accuracy": "Medium, good for aggregate analysis",
+      "strengths": ["Objective measures", "Identifies patterns", "Quantifiable results"],
+      "limitations": ["Requires large datasets", "May miss individual cases", "Statistical significance needed"]
+    }
+  },
+  
+  "bias_intersectionality": {
+    "description": "Recognition that individuals can experience multiple forms of bias simultaneously",
+    "examples": {
+      "gender_racial": "Black women facing both racism and sexism",
+      "age_disability": "Older adults with disabilities facing compound discrimination",
+      "sexual_orientation_religious": "LGBTQ+ individuals in religious communities",
+      "socioeconomic_racial": "Poor minorities facing class and race bias",
+      "gender_age": "Older women facing ageism and sexism"
+    },
+    "detection_challenges": [
+      "Multiple bias types in single statement",
+      "Compound effects of different biases",
+      "Unique experiences not captured by single categories",
+      "Cultural and contextual variations"
+    ]
+  },
+  
+  "cultural_considerations": {
+    "description": "Bias detection must account for cultural differences in language and expression",
+    "factors": [
+      "Language variations and dialects",
+      "Cultural communication styles",
+      "Historical and social context",
+      "Power dynamics and privilege",
+      "Generational differences",
+      "Regional and geographic variations",
+      "Religious and spiritual contexts",
+      "Professional and academic contexts"
+    ],
+    "challenges": [
+      "What's biased in one culture may be normal in another",
+      "Historical context affects interpretation",
+      "Power dynamics influence bias impact",
+      "Intent vs. impact considerations",
+      "Evolving language and social norms"
+    ]
+  }
+}

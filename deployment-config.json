@@ -1,0 +1,29 @@
+{
+  "project": {
+    "name": "theoria-bias-detector",
+    "description": "AI-powered bias detection system"
+  },
+  "backend": {
+    "platform": "railway",
+    "rootDirectory": "theoria backend",
+    "environmentVariables": {
+      "ENVIRONMENT": "production",
+      "FRONTEND_URL": "https://your-vercel-app.vercel.app"
+    },
+    "healthCheckPath": "/health",
+    "port": 8000
+  },
+  "frontend": {
+    "platform": "vercel",
+    "rootDirectory": "front",
+    "buildCommand": "npm run build",
+    "outputDirectory": "dist",
+    "environmentVariables": {
+      "VITE_API_URL": "https://your-railway-app.railway.app"
+    }
+  },
+  "domains": {
+    "frontend": "theoria-app.com",
+    "backend": "api.theoria-app.com"
+  }
+}
